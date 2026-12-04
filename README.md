@@ -4,6 +4,8 @@ DynamicSoaring is the repository for a GVRSF/CWSF 2027 science fair project on a
 
 Start with the [GVRSF 2027 workspace](GVRSF2027/README.md) and the [project brief](GVRSF2027/docs/dynamic-soaring-project-brief.md) for the research background, aircraft concept, and evaluation plan.
 
+[March 31 research plan](GVRSF2027/docs/march-2027-plan.md) · [Weekly progress tracker #1](https://github.com/titancoder12/DynamicSoaring/issues/1)
+
 ## Project status
 
 - **Simulation.** The JSBSim starter suite includes a recorded seven-case experiment that checks energy accounting in still air, uniform wind, and wind shear. It uses a standard sailplane and a simple glide controller. Dynamic-soaring and adaptive controllers are planned, so the controller comparison is still ahead. [Simulation setup and workflow](GVRSF2027/experiments/README.md) · [EXP-001 sanity checks](GVRSF2027/experiments/EXP-001-sanity-checks/README.md)
