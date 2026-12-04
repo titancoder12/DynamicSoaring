@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dynamic soaring · Board workshop</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eeeae2;color:#182f35;font:16px/1.4 system-ui,sans-serif}main{max-width:1450px;margin:24px auto;padding:30px;background:#fffdf6}header{border-top:8px solid #205b63;border-bottom:1px solid #8d9e9e;padding:20px 0}h1,h2{font-family:Georgia,serif}h1{font-size:clamp(34px,4vw,64px);margin:0}h2{font-size:26px;margin:0 0 14px}p{margin:5px 0}section{margin:20px 0;padding:6px 16px 16px;border-left:1px solid #a9b7b3}.panels{display:grid;grid-template-columns:1fr 1.6fr 1fr}.slot{border:1px dashed #78918b;min-height:88px;padding:12px;margin:12px 0;color:#425853;background:#f7f5eb}.large{min-height:165px}.caption{font:14px/1.4 system-ui;color:#4f615b}.help{padding:14px 0;font-size:14px}button{padding:8px 16px;border:1px solid #205b63;background:white;color:#194b50;cursor:pointer}button:focus,[contenteditable]:focus{outline:3px solid #c48434}footer{border-top:1px solid #9baea8;padding-top:12px}.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}@media(max-width:750px){.panels{grid-template-columns:1fr}main{margin:0;padding:18px}}@page{size:landscape;margin:8mm}@media print{.help,.tools{display:none}main{margin:0;padding:8px;max-width:none}h1{font-size:32px}h2{font-size:21px}.panels{grid-template-columns:1fr 1.6fr 1fr}.slot{min-height:50px}.large{min-height:95px}section{margin:8px 0;padding:4px 10px}body{background:white;font-size:13px}header{padding:8px 0}}
+</style></head><body><main>
+<div class="help">Board layout worksheet · Edit text directly. Download a copy to keep edits. Use print preview for a scaled proof.</div>
+<header><h1 contenteditable="true">[Christopher’s project title]</h1><p contenteditable="true">[Student author · research question in your own words]</p></header>
+<div class="panels"><section><h2 contenteditable="true">Aircraft and design</h2><div class="slot large" contenteditable="true">[Aircraft photograph or sketch. Label the sensors and the parts you designed.]</div><p contenteditable="true">[One change between the first and flown designs. What evidence prompted it?]</p></section>
+<section><h2 contenteditable="true">Field experiment</h2><div class="slot large" contenteditable="true">[Place the main measured figure here. Show motor state, altitude, airspeed and energy on a shared clock. Mark the comparison boundaries.]</div><div class="slot" contenteditable="true">[All attempts, including failures. Label units, uncertainty, flight count and comparison method.]</div><p class="caption" contenteditable="true">[Christopher’s interpretation · flight IDs · airframe and code revisions]</p></section>
+<section><h2 contenteditable="true">What the evidence supports</h2><div class="slot" contenteditable="true">[Measured finding, limitation and one surprising flight.]</div><div class="slot" contenteditable="true">[Diagram of the module on this aircraft. Label potential applications as proposed.]</div></section></div>
+<footer contenteditable="true">[Student-verified sources · contributions and assistance · evidence index]</footer>
+<div class="tools"><button id="save">Download edited worksheet</button><button onclick="window.print()">Print proof</button></div>
+</main><script>
+document.getElementById('save').addEventListener('click',()=>{
+ const doc=document.documentElement.cloneNode(true);
+ const file=new Blob(['<!doctype html>\n',doc.outerHTML],{type:'text/html'});
+ const url=URL.createObjectURL(file);
+ const link=document.createElement('a');link.href=url;link.download='dynamic-soaring-board-workshop.html';link.click();
+ setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
+</script></body></html>

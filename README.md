@@ -4,7 +4,9 @@ DynamicSoaring is the repository for a GVRSF/CWSF 2027 science fair project on a
 
 Start with the [GVRSF 2027 workspace](GVRSF2027/README.md) and the [project brief](GVRSF2027/docs/dynamic-soaring-project-brief.md) for the research background, aircraft concept, and evaluation plan.
 
-[March 31 research plan](GVRSF2027/docs/march-2027-plan.md) · [Weekly progress tracker #1](https://github.com/titancoder12/DynamicSoaring/issues/1)
+Christopher is designing, building and flying his own fixed-wing UAV to test dynamic soaring. Its onboard sensors and software are designed as a module that could be adapted to other compatible UAVs. The project evaluates the system on Christopher’s aircraft.
+
+[March 31 build, flight and judging plan](GVRSF2027/docs/march-2027-plan.md) · [Weekly progress tracker #1](https://github.com/titancoder12/DynamicSoaring/issues/1)
 
 ## Project status
 
