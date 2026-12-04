@@ -6,6 +6,8 @@
 
 This is the active workspace for the GVRSF/CWSF 2027 aircraft project. The existing science-fair documents were moved here from `docs/GVRSF2027/` into `GVRSF2027/docs/`. The move preserves their research content and updates their links.
 
+For each progress review, start at the [repository overview](../README.md#resume-a-project-review), [tracker #1](https://github.com/titancoder12/DynamicSoaring/issues/1) and [design decisions](docs/design-decisions.md).
+
 ## Start here
 
 1. [Research overview](docs/README.md).
@@ -48,13 +50,13 @@ Use the existing [technical dossier](../docs/projects/ai-powered-adaptive-dynami
 
 ## Working files and GitHub
 
-In a local Work task, create files inside the selected local checkout of `eugenelin89/cwsf2027-research`. In a cloud task, use its repository working copy. Report the actual absolute working path after inspecting the environment; this document does not prescribe a path on the user's Mac.
+Use a working copy of `titancoder12/DynamicSoaring` for current design changes, software, experiments and evidence. The earlier research repository is a historical source for imported material.
 
 The durable project record is the remote GitHub repository. For the authorized CAD task, commit and push completed, checked milestones using the permitted branch workflow. Verify the remote commit before reporting the milestone as uploaded. Include the branch, commit SHA, changed paths, and GitHub link in the handoff. Report any artifact that remains only in the working environment.
 
 Keep model source and final deliverables together. Preserve unrelated changes. Exclude local environments, caches, Blender backups, and temporary renders. If an artifact exceeds the supported upload/storage limits, use the repository's supported large-file workflow when available and document the exact disposition; do not silently omit it.
 
-The [repository instructions](../AGENTS.md) and [D-021 relocation decision](../docs/07-decision-log.md#d-021--create-the-root-gvrsf2027-workspace-and-repository-backed-cad-workflow) describe the scope of this organization change.
+The [repository instructions](../AGENTS.md) and [D-021 relocation decision](https://github.com/eugenelin89/cwsf2027-research/blob/main/docs/07-decision-log.md#d-021--create-the-root-gvrsf2027-workspace-and-repository-backed-cad-workflow) describe the scope of this organization change.
 
 [Repository home](../README.md)
 

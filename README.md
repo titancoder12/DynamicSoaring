@@ -1,12 +1,16 @@
 # DynamicSoaring
 
-DynamicSoaring is the repository for a GVRSF/CWSF 2027 science fair project on albatross-inspired dynamic soaring and adaptive flight control. Albatrosses can gain flight energy by crossing layers of air moving at different speeds. The project asks whether a small glider can use that same wind shear to extend its flight and whether adaptive control improves energy performance and robustness compared with conventional control in uncertain or changing winds.
+This repository is the source of truth for Christopher’s GVRSF/CWSF 2027 science fair project on albatross-inspired dynamic soaring and adaptive flight control. Albatrosses can gain flight energy by crossing layers of air moving at different speeds. The project asks whether a small glider can use that same wind shear to extend its flight and whether adaptive control improves energy performance and robustness compared with conventional control in uncertain or changing winds.
 
 Start with the [GVRSF 2027 workspace](GVRSF2027/README.md) and the [project brief](GVRSF2027/docs/dynamic-soaring-project-brief.md) for the research background, aircraft concept, and evaluation plan.
 
 Christopher is designing, building and flying his own fixed-wing UAV to test dynamic soaring. Its onboard sensors and software are designed as a module that could be adapted to other compatible UAVs. The project evaluates the system on Christopher’s aircraft.
 
-[March 31 build, flight and judging plan](GVRSF2027/docs/march-2027-plan.md) · [Weekly progress tracker #1](https://github.com/titancoder12/DynamicSoaring/issues/1)
+## Resume a project review
+
+1. Open [progress tracker #1](https://github.com/titancoder12/DynamicSoaring/issues/1). Read the latest dated update and open milestone, then follow the links to the actual build files, measurements or runs.
+2. Read the [design decisions](GVRSF2027/docs/design-decisions.md) for what Christopher has chosen and why. Use the [March 31 roadmap](GVRSF2027/docs/march-2027-plan.md) for upcoming work and dates.
+3. At the end of a review, record what changed, the supporting evidence and the next action. Keep design files and test results with the revision that produced them. Record a dated decision when a design choice changes.
 
 ## Project status
 

@@ -1,0 +1,7 @@
+# DynamicSoaring project handoff
+
+Use `titancoder12/DynamicSoaring` as the project record. Start a returning design or progress session from the [README review links](README.md#resume-a-project-review), current `main` and [tracker #1](https://github.com/titancoder12/DynamicSoaring/issues/1). Check the linked issue comments, commits and artifacts before describing the current state.
+
+For substantive work, save source files and evidence in the relevant [project workspace folder](GVRSF2027/README.md#file-locations). Identify the design revision, conditions and units for measurements. Distinguish estimates, simulations, bench measurements and actual flights. Attribute student work and assistance. Keep personal details and exact flight locations private.
+
+Record accepted design choices in the [design log](GVRSF2027/docs/design-decisions.md), changes to dates or scope in the [roadmap](GVRSF2027/docs/march-2027-plan.md), and dated progress with evidence, blockers and the next action in tracker #1. A proposal or target date remains open until there is evidence of completion. Earlier research-repository links provide provenance for imported work.

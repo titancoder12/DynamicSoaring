@@ -1,9 +1,9 @@
 # Work prompt register
 
 **Established:** 2026-11-12  
-**Repository:** https://github.com/eugenelin89/cwsf2027-research
+**Active repository:** https://github.com/titancoder12/DynamicSoaring
 
-This is the authoritative register for saved Work tasks, their dependencies, and the next task to run. Read the current remote repository state and `AGENTS.md` before executing a prompt. The numbered documents are handoff instructions; saving them does not start or schedule a Work session.
+This register tracks the numbered CAD tasks and their dependencies. For overall progress and priorities, use [tracker #1](https://github.com/titancoder12/DynamicSoaring/issues/1) and the [March 31 roadmap](../docs/march-2027-plan.md). The earlier repository commit links below identify the origin of the coupon design. Read the current remote repository state and `AGENTS.md` before executing a prompt. The numbered documents are handoff instructions; saving them does not start or schedule a Work session.
 
 ## Current tasks
 
