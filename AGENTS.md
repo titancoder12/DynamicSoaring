@@ -5,3 +5,5 @@ Use `titancoder12/DynamicSoaring` as the project record. Start a returning desig
 For substantive work, save source files and evidence in the relevant [project workspace folder](GVRSF2027/README.md#file-locations). Identify the design revision, conditions and units for measurements. Distinguish estimates, simulations, bench measurements and actual flights. Attribute student work and assistance. Keep personal details and exact flight locations private.
 
 Record accepted design choices in the [design log](GVRSF2027/docs/design-decisions.md), changes to dates or scope in the [roadmap](GVRSF2027/docs/march-2027-plan.md), and dated progress with evidence, blockers and the next action in tracker #1. A proposal or target date remains open until there is evidence of completion. Earlier research-repository links provide provenance for imported work.
+
+For each agreed next activity, prepare a dated Grade 12 step-by-step tutorial in advance. Keep the editable Markdown and matching PDF together in `GVRSF2027/docs/tutorials/`, and link the tutorial in tracker #1. Use the student's actual equipment and available time when choosing the steps.
