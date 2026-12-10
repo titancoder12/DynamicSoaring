@@ -12,6 +12,13 @@ Copy this template to `GVRSF2027/validation/activity-003/session.md`. Fill only 
 - Airspeed kit or loan, compatible interface, included probe/tubing/cable, dated CAD quote and delivery estimate:
 - What I verified, what needs a bench test, and next action for the Dec 11 review:
 
+## Aerodynamics inside the sensor decision (8 minutes)
+
+- My predicted airspeed and GPS ground speed in the 12 m/s airspeed, 5 m/s direct headwind example (m/s):
+- Which speed belongs in the air-relative energy calculation, and why? What did I revise after checking?
+- My sketch of the total and static pressure openings, or a link to it:
+- One item or connector I checked in the AIR row because of this sketch:
+
 ## Components and December buying decisions
 
 Update the [component register](../../../design/procurement/parts.csv) for individual parts. Use this section for the decision you can explain at the review.
