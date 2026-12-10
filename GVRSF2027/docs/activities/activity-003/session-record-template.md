@@ -12,6 +12,18 @@ Copy this template to `GVRSF2027/validation/activity-003/session.md`. Fill only 
 - Airspeed kit or loan, compatible interface, included probe/tubing/cable, dated CAD quote and delivery estimate:
 - What I verified, what needs a bench test, and next action for the Dec 11 review:
 
+## Components and December buying decisions
+
+Update the [component register](../../../design/procurement/parts.csv) for individual parts. Use this section for the decision you can explain at the review.
+
+- Link to the dated register update and any confirmed equipment loans:
+- Most time-sensitive part, exact model, compatible fallback and quoted arrival:
+- Whole-aircraft budget agreed with family (CAD), or who will confirm and when:
+- Estimated purchases including spares, shipping and tax (CAD), plus costs still unknown:
+- Dec 11 early group: what was ordered or reserved, what is pending, and Jan 8 arrival risks:
+- Dec 14 follow-up: blocker, backup, owner and action date:
+- Dec 18 decisions awaiting airframe or assist-mode selection, including Jan 15 need-by date:
+
 ## Optional ESP32 / MPU6050 exercise
 
 - Date, actual start/end and route:
