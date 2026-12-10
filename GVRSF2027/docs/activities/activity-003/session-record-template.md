@@ -2,7 +2,19 @@
 
 Copy this template to `GVRSF2027/validation/activity-003/session.md`. Fill only the work you did. Keep original CSVs alongside the record.
 
-- Date, actual start/end and route (IMU bench / equipment and sourcing):
+## Controller and airspeed route (revised December 9)
+
+- Date, time spent, and route (controller bench / specifications and sourcing):
+- Controller manufacturer, exact revision, on hand or candidate, and source:
+- IMU / barometer and source for each specification:
+- If available, firmware version, raw log link, motion and pressure/altitude field names, units, observed intervals, and response to tilting:
+- If unavailable, planned log check, access or loan option, and lead time:
+- Airspeed kit or loan, compatible interface, included probe/tubing/cable, dated CAD quote and delivery estimate:
+- What I verified, what needs a bench test, and next action for the Dec 11 review:
+
+## Optional ESP32 / MPU6050 exercise
+
+- Date, actual start/end and route:
 - Activity 001 note or measurement question carried forward:
 - Which board produced the Activity 002 captures, if known? What records that identification?
 - Logger board marking, IMU breakout marking, sketch revision, library version:
