@@ -10,7 +10,8 @@ Christopher is designing, building and flying his own fixed-wing UAV to test dyn
 
 1. Open [progress tracker #1](https://github.com/titancoder12/DynamicSoaring/issues/1). Read the latest dated update and open milestone, then follow the links to the actual build files, measurements or runs.
 2. Read the [design decisions](GVRSF2027/docs/design-decisions.md) for what Christopher has chosen and why. Use the [March 31 roadmap](GVRSF2027/docs/march-2027-plan.md) for upcoming work and dates.
-3. At the end of a review, record what changed, the supporting evidence and the next action. Keep design files and test results with the revision that produced them. Record a dated decision when a design choice changes.
+3. For a work session, open the [numbered activities and coaching handover](GVRSF2027/docs/activities/README.md). Use the guide linked in the latest tracker update.
+4. At the end of a review, record what changed, the supporting evidence and the next action. Keep design files and test results with the revision that produced them. Record a dated decision when a design choice changes.
 
 ## Project status
 
