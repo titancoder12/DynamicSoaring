@@ -23,3 +23,4 @@ Before posting, open the editable Markdown and printable PDF. Check that both in
 | [001](2026-12-04-activity-001.md) | From a virtual glide to a real flight log | [PDF](2026-12-04-activity-001.pdf) |
 | [002](2026-12-05-activity-002.md) | Can I trust my first flight logger? | [PDF](2026-12-05-activity-002.pdf) |
 | [003](2026-12-07-activity-003.md) | What parts do we need to order first? | [PDF](2026-12-07-activity-003.pdf) |
+| [004](2026-12-12-activity-004.md) | What can I choose before I order? Includes the open Activity 003 evidence on page 1. | [PDF and worksheet](2026-12-12-activity-004.pdf) |

@@ -1,6 +1,6 @@
 # Retrofit installation and aircraft balance
 
-Copy components.csv to a revision-specific filename. Add rows for every installed item. Weigh each item and measure its longitudinal centre relative to a single marked datum, positive aft. Split the retrofit from the host electronics. Remove genuinely unused rows. Blank readings indicate missing measurements.
+Copy [components.csv](components.csv) to a revision-specific filename. For [Activity 004](../../docs/activities/2026-12-12-activity-004.md), start from the proposed four-servo V-tail layout and compare the sum with the 1,600 g target. Use the basis and source columns for each estimate or measurement. Make a second copy for the alternate battery position, moving only the pack and anything that actually moves with it. Use a separate case for optional computing. Add rows for every installed item. Weigh each item and measure its longitudinal centre relative to a single marked datum, positive aft. Split the retrofit from the host electronics. Remove genuinely unused rows. Blank readings indicate missing measurements.
 
 Run `python3 balance.py your-revision.csv` from this directory. The calculation is the sum of each component's mass times its position, divided by total mass. Compare configurations before and after retrofit installation, then check against the physically balanced aircraft and its design-specific allowable CG range. Record the datum, battery position, scale resolution and whether each value was estimated or measured. A computed CG alone does not establish stability or readiness to fly.
 

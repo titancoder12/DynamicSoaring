@@ -22,7 +22,7 @@ The delivered `wing-section-v001` consists of two identical 40 mm span panel ins
 
 This coupon can help investigate printing, dimensional accuracy, spar/pin fit, actual part mass, assembly, and exploratory stiffness. Its modified symmetric thickness profile is a manufacturing surrogate. Extending or scaling it does not produce a validated flight wing.
 
-The earlier approximately 850 mm flying wing remains a candidate. The final airframe configuration, wing airfoil and planform, component inventory, all-up mass, CG range, structural loads, and aircraft performance remain to be established. No body/equipment-bay model or full-aircraft assembly is created by this planning milestone.
+The [December 11 design review](design-decisions.md) starts from a proposed 1.50 m pusher with an upward V-tail. Use the [six-step parts workflow](../design/procurement/README.md) to test the 1.6 kg target. The final airframe configuration, wing airfoil and planform, component inventory, all-up mass, CG range, structural loads, and aircraft performance remain to be established. No body/equipment-bay model or full-aircraft assembly is created by this planning milestone.
 
 ## 3. What can we design before those tests?
 
@@ -130,7 +130,7 @@ Track the decision, required evidence, evidence path, resulting design revision,
 
 A later complete-aircraft build requires its own integration and structural/functional checks. Any flight suitability or performance claim requires evidence appropriate to the actual aircraft and operating conditions. Passing Gates A or B does not establish dynamic-soaring capability, endurance, or an adaptive-controller advantage.
 
-The scope of later physical validation must follow the selected science question. Outdoor dynamic soaring is not automatically required to complete a rigorous simulation study with bounded physical evidence, as the [project brief](dynamic-soaring-project-brief.md#26-fw-01-and-the-physical-aircraft-track) explains.
+The scope of later physical validation must follow the selected science question. The [current March plan](march-2027-plan.md) requires real flight evidence and tracks the powered comparison separately from simulation.
 
 ## 8. Planned file locations and handoff
 

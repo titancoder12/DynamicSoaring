@@ -1,6 +1,6 @@
 # DynamicSoaring
 
-This repository is the source of truth for Christopher’s GVRSF/CWSF 2027 science fair project on albatross-inspired dynamic soaring and adaptive flight control. Albatrosses can gain flight energy by crossing layers of air moving at different speeds. The project asks whether a small glider can use that same wind shear to extend its flight and whether adaptive control improves energy performance and robustness compared with conventional control in uncertain or changing winds.
+This repository is the source of truth for Christopher’s GVRSF/CWSF 2027 science fair project on albatross-inspired dynamic soaring and adaptive flight control. Albatrosses can gain flight energy by crossing layers of air moving at different speeds. The working question is whether powered dynamic soaring can reduce battery watt-hours per kilometre of net forward progress compared with conventional powered cruise on the same aircraft.
 
 Start with the [GVRSF 2027 workspace](GVRSF2027/README.md) and the [project brief](GVRSF2027/docs/dynamic-soaring-project-brief.md) for the research background, aircraft concept, and evaluation plan.
 

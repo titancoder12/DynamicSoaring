@@ -17,9 +17,9 @@ These are rehearsal prompts. Christopher drafts and delivers the talk in his own
 
 | Time | Action | Prompt |
 | --- | --- | --- |
-| 0:00–0:25 | Hold or point to the detachable instrument package. | Where could this aircraft get energy during unpowered flight? |
+| 0:00–0:25 | Hold or point to the detachable instrument package. | Can changing winds reduce battery use for the same forward distance? |
 | 0:25–0:55 | Point out one sensor, one decision and one output. | What changes when assistance is enabled? What stays on the host aircraft? |
-| 0:55–1:45 | Ask the listener to predict the energy change in one logged motor-off segment; reveal the trace. | What would you see if the aircraft only traded altitude for speed? How uncertain is the measurement? |
+| 0:55–1:45 | Ask the listener to predict which run used less battery per forward kilometre. Reveal the paired Wh/km and endpoint conditions. | What would you see if the aircraft only traded altitude for speed? How uncertain is the measurement? |
 | 1:45–2:25 | Move from the single trace to all attempts. | How large was the paired difference? Which flights finished? What changed with different winds? |
 | 2:25–3:00 | Show one design revision and the module interface. | What did you do yourself? Which parts could another aircraft reuse, and what would need validation? |
 

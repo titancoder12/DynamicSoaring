@@ -10,7 +10,7 @@ When this task is selected, develop an adjustable preliminary layout of the comp
 
 Read `AGENTS.md`, its required references, the canonical plan, current requirements, CAD review and relevant aircraft/control documentation. Inspect the current remote branch and existing changes; preserve unrelated work and report the actual working directory and starting commit. Check which CAD and Blender tools actually execute in this session, distinguishing cloud tools from the user's computer.
 
-The approximately 850 mm flying wing, pusher arrangement and earlier component shortlist remain candidates. Evaluate them against the research purpose and available evidence. Do not simply scale the construction coupon into a full wing or adopt its modified NACA 0012 profile as the final flight airfoil.
+Start from the current [design decisions](../docs/design-decisions.md) and [component register](../design/procurement/parts.csv). Evaluate the proposed 1.50 m pusher and upward V-tail against the research purpose, mass target and available evidence. Do not simply scale the construction coupon into a full wing or adopt its modified NACA 0012 profile as the final flight airfoil.
 
 This task can proceed before prompt 003 produces physical coupon results. It may also proceed alongside prompt 002's corrections, provided it neither reuses unchecked modified coupon geometry nor represents unresolved findings as fixed. Preserve prompts 001–003 and the existing v001 coupon. Identify any particular interface or decision that genuinely requires a pending measurement; continue independent layout work with explicit assumptions.
 
