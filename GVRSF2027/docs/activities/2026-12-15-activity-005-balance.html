@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Activity 005 · Battery position and balance</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f6f5;color:#173738;font:16px/1.45 system-ui,sans-serif}
+main{max-width:920px;margin:auto;background:white;padding:clamp(12px,4vw,42px);border-top:7px solid #116961}
+h1{margin:6px 0 12px;font:700 clamp(28px,5vw,42px)/1.15 Georgia,serif}
+h2{font-size:19px;margin-bottom:6px}
+p{margin:6px 0 15px}
+header b,small{font-size:13px;color:#126458}
+label{display:block;font-weight:600}
+input,button{font:inherit;color:inherit;min-height:36px;border:1px solid #a6bdb8;border-radius:4px;padding:4px 8px;max-width:100%}
+input[type=number]{text-align:right;width:100%;font-variant-numeric:tabular-nums}
+input:user-invalid{background:#ffeedc;border-color:#bb5b0c}
+button{background:#116961;color:white;cursor:pointer;padding:7px 14px}
+button:disabled{background:#687777;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.summary{background:#e4f2ed;padding:14px;margin:18px 0 8px;display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}
+output{display:block;font-size:21px;font-weight:700}
+table{table-layout:fixed;overflow-wrap:anywhere;border-collapse:collapse;width:100%;margin:8px 0}
+td,th{text-align:left;padding:5px;border-bottom:1px solid #d4e0dd}
+td:first-child,th:first-child{width:50%}
+th{color:white;background:#20585a}
+tr:nth-child(even){background:#f5f9f8}
+tr.pack{background:#f7edce}
+#status{font-weight:600;color:#815108}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+@media(max-width:550px){body{font-size:14px}td,th{padding:3px}td:first-child,th:first-child{width:43%}input{padding:3px}output{font-size:17px}}
+@media print{main{padding:0;border:none}body{font-size:10pt;background:white}.actions,.screen{display:none}h1{font-size:18pt}p,.summary{margin:4px 0}td,th{padding:2px}input{min-height:0;padding:0;border:none}th{color:black}tr{break-inside:avoid}output{font-size:13pt}}
+</style>
+</head>
+<body>
+<main>
+<header><b>GVRSF 2027 &nbsp; / &nbsp; ACTIVITY 005</b>
+<h1>Where will the aircraft balance?</h1>
+<p>Start with the December 12 mass estimates. Mark the nose as zero. Enter each item’s estimated centre in millimetres aft of the nose. Measure both battery positions to the centre of the same pack.</p></header>
+<div class="grid">
+<label>Drawing revision<input id="revision" placeholder="Date or revision"></label>
+<label>Mass target (g)<input id="target" type="number" min="0.01" step="any" value="1600" required></label>
+<label>Battery A (mm)<input id="positionA" type="number" min="0" step="any" required placeholder="From nose"></label>
+<label>Battery B (mm)<input id="positionB" type="number" min="0" step="any" required placeholder="From nose"></label>
+</div>
+<div class="summary" aria-live="polite">
+<div>Listed mass<output id="total"></output></div>
+<div>Target minus listed mass<output id="margin"></output></div>
+<div>CG with pack A<output id="cgA"></output></div>
+<div>CG with pack B<output id="cgB"></output></div>
+</div>
+<p id="status" role="status"></p>
+<p class="screen">Use the same drawing for both cases. For a group, use its mass-weighted centre. Split a group using the spare rows if its parts are far apart. Reduce the original mass by the amount moved. Enter 0 g only for excluded items. Keep unknown additions in your notes.</p>
+<table>
+<thead><tr><th scope="col">Installed item</th><th scope="col">Mass (g)</th><th scope="col">Centre (mm)</th></tr></thead>
+<tbody id="parts"></tbody>
+</table>
+<p><small>Planning estimates · 1,294 g initially includes the Pi, cooler, regulator and optional capacitors. The unpriced extra current monitor has no assigned mass. Check which parts you actually need. Reweigh after fabrication.</small></p>
+<p>CG = sum of (mass × centre) divided by total mass. Compare the result with a justified CG range for this design before drawing conclusions about stability.</p>
+<div class="actions">
+<button type="button" id="print">Print or save PDF</button>
+<button type="button" id="saveA">Download A.csv</button>
+<button type="button" id="saveB">Download B.csv</button>
+</div>
+<p class="screen">Save before closing. CSV files work with the project’s balance.py calculator. A PDF also keeps unfinished work. This worksheet runs locally.</p>
+<small>Created with OpenAI Codex from project estimates. Christopher verifies the masses, positions and interpretation.</small>
+</main>
+<script>
+const partData = [
+  ["Flight battery", 190],
+  ["LW-PLA structure", 350],
+  ["PETG parts", 70],
+  ["PLA parts", 30],
+  ["Wing spars", 80],
+  ["Tail reinforcement", 20],
+  ["Motor", 70],
+  ["Propeller and adapter", 25],
+  ["Speed controller", 40],
+  ["Four servos", 60],
+  ["Linkages and horns", 25],
+  ["Hinges", 10],
+  ["Flight controller", 35],
+  ["GNSS", 10],
+  ["Receiver", 5],
+  ["Pitot and pressure sensor", 20],
+  ["Storage cards", 2],
+  ["Raspberry Pi", 46],
+  ["Pi cooler", 30],
+  ["Regulator", 36],
+  ["Power wiring and connectors", 25],
+  ["Servo extensions", 20],
+  ["Fasteners and inserts", 20],
+  ["Battery retention", 10],
+  ["Adhesives", 30],
+  ["Optional capacitors", 5],
+  ["Insulation", 10],
+  ["Landing protection", 20],
+  ["", 0], ["", 0], ["", 0], ["", 0]
+];
+const element = id => document.getElementById(id);
+function numberInput(label, value) {
+  const input = document.createElement("input");
+  input.type = "number";
+  input.min = "0";
+  input.step = "any";
+  input.setAttribute("aria-label", label);
+  input.value = value;
+  return input;
+}
+const rows = partData.map(([name, mass], index) => {
+  const tr = element("parts").insertRow();
+  const label = tr.insertCell();
+  if (name) {
+    label.textContent = name;
+  } else {
+    const extra = document.createElement("input");
+    extra.placeholder = "Extra item";
+    extra.setAttribute("aria-label", "Extra item " + (index - 27));
+    label.append(extra);
+  }
+  const massBox = numberInput((name || "Extra " + index) + " mass in grams", mass);
+  massBox.required = true;
+  tr.insertCell().append(massBox);
+  const posBox = numberInput((name || "Extra " + index) + " centre in mm", "");
+  if (index === 0) {
+    tr.className = "pack";
+    tr.insertCell().textContent = "A / B above";
+    massBox.min = "0.01";
+  } else {
+    tr.insertCell().append(posBox);
+  }
+  return {name, label, massBox, posBox};
+});
+function getItems(which) {
+  return rows.map((row, index) => ({
+    name: row.name || row.label.firstChild.value.trim(),
+    mass: row.massBox.valueAsNumber,
+    position: (index === 0 ? element("position" + which) : row.posBox).valueAsNumber
+  })).filter(item => item.mass !== 0);
+}
+function calculate() {
+  const items = getItems("A");
+  const mass = items.reduce((sum, item) => sum + item.mass, 0);
+  const massOK = rows.every(row => row.massBox.validity.valid);
+  const margin = element("target").valueAsNumber - mass;
+  element("total").textContent = massOK ? mass.toFixed(1) + " g" : "Check masses";
+  element("margin").textContent = massOK && element("target").validity.valid ? margin.toFixed(1) + " g" : "—";
+  const missing = items.filter(item => !item.name || !Number.isFinite(item.position) || item.position < 0).length;
+  const centres = {};
+  for (const which of ["A", "B"]) {
+    const current = getItems(which);
+    const ready = massOK && current.every(item => item.name && Number.isFinite(item.position) && item.position >= 0);
+    element("save" + which).disabled = !ready;
+    centres[which] = ready ? current.reduce((sum, item) => sum + item.mass * item.position, 0) / mass : NaN;
+    element("cg" + which).textContent = ready ? centres[which].toFixed(2) + " mm" : "Incomplete";
+  }
+  let message = "Check each mass. The battery needs a positive mass.";
+  if (massOK) {
+    const delta = centres.B - centres.A;
+    if (missing) message = "Case A needs a name or position for " + missing + (missing === 1 ? " item." : " items.");
+    else if (!Number.isFinite(delta)) message = "Enter battery position B to compare.";
+    else if (element("positionA").valueAsNumber === element("positionB").valueAsNumber) message = "Choose a different position for case B.";
+    else message = "Moving the pack from A to B shifts the CG " + Math.abs(delta).toFixed(2) + " mm " + (delta < 0 ? "forward." : "aft.");
+  }
+  element("status").textContent = message;
+}
+function download(which) {
+  const lines = ["component,mass_g,x_mm,basis,source_or_note"];
+  const rev = element("revision").value.trim().replaceAll('"', '""');
+  const note = '"Activity 005 case ' + which + (rev ? " / " + rev : "") + '"';
+  for (const item of getItems(which)) {
+    const name = item.name.replace(/^[=+@-]/, "'$&").replaceAll('"', '""');
+    lines.push(['"' + name + '"', item.mass, item.position, "estimate", note].join(","));
+  }
+  const url = URL.createObjectURL(new Blob([lines.join("\r\n") + "\r\n"], {type:"text/csv;charset=utf-8"}));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "activity-005-" + which + ".csv";
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+document.addEventListener("input", calculate);
+element("print").onclick = () => window.print();
+element("saveA").onclick = () => download("A");
+element("saveB").onclick = () => download("B");
+calculate();
+</script>
+</body>
+</html>
