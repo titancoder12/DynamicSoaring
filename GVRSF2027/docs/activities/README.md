@@ -25,3 +25,4 @@ Before posting, open the editable Markdown and printable PDF. Check that both in
 | [003](2026-12-07-activity-003.md) | What parts do we need to order first? | [PDF](2026-12-07-activity-003.pdf) |
 | [004](2026-12-12-activity-004.md) | What can I choose before I order? Includes the open Activity 003 evidence on page 1. | [PDF and worksheet](2026-12-12-activity-004.pdf) |
 | [005](2026-12-15-activity-005.md) | Which parts can I order this week? Use the open items from 004 and the [offline balance worksheet](2026-12-15-activity-005-balance.html). | [PDF and decision sheet](2026-12-15-activity-005.pdf) |
+| [006](2026-12-21-activity-006.md) | Which parts can we order today? Finish the 005 evidence, starting with the Jan 8 electronics. [Updated CG calculator](2026-12-21-activity-006-balance.html) | [Fillable PDF](2026-12-21-activity-006.pdf) |
