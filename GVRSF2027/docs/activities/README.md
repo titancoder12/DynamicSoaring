@@ -2,6 +2,10 @@
 
 Start a new session from the latest dated entry in [tracker #1](https://github.com/titancoder12/DynamicSoaring/issues/1). It identifies the open activity and where Christopher stopped. The [decision log](../design-decisions.md) records the choices that apply across sessions. The [March 31 roadmap](../march-2027-plan.md) sets their order.
 
+## Current commitments from December 22
+
+Carry one [Ingenious+ checkpoint](../ingenious-plus.md) into each session until receipt and both releases are verified. Begin with the earliest unfinished action and the actual portal deadline. Leave drafts private. Skip the completed airspeed lesson. Retain sensor calibration and the pilot-controlled test before assisted flight. Until the [single purchase](../../design/procurement/README.md) is confirmed, carry forward each blocker and the next check for the whole cart. Never turn a parts review into a separate checkout.
+
 ## Preparing the next activity
 
 1. **Start from Christopher’s last result.** Open the linked log, drawing, calculation or parts row. Begin the guide with brief feedback on what it shows, what remains open and why the next task follows. Resume unfinished work at the first open step. Preserve any measurements already taken.
@@ -25,4 +29,4 @@ Before posting, open the editable Markdown and printable PDF. Check that both in
 | [003](2026-12-07-activity-003.md) | What parts do we need to order first? | [PDF](2026-12-07-activity-003.pdf) |
 | [004](2026-12-12-activity-004.md) | What can I choose before I order? Includes the open Activity 003 evidence on page 1. | [PDF and worksheet](2026-12-12-activity-004.pdf) |
 | [005](2026-12-15-activity-005.md) | Which parts can I order this week? Use the open items from 004 and the [offline balance worksheet](2026-12-15-activity-005-balance.html). | [PDF and decision sheet](2026-12-15-activity-005.pdf) |
-| [006](2026-12-21-activity-006.md) | Which parts can we order today? Finish the 005 evidence, starting with the Jan 8 electronics. [Updated CG calculator](2026-12-21-activity-006-balance.html) | [Fillable PDF](2026-12-21-activity-006.pdf) |
+| [006](2026-12-21-activity-006.md) | Can we place one complete order? Revised Dec 22 with [parts checklist](Activity-006-parts-checklist.pdf) and [Ingenious+](../ingenious-plus.md). [Updated CG calculator](2026-12-21-activity-006-balance.html) | [Fillable PDF](2026-12-21-activity-006.pdf) |

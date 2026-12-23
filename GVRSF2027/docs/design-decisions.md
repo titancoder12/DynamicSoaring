@@ -38,3 +38,12 @@ The workflow and aircraft proposal come from the project team. OpenAI Codex orga
 - **Ordering priorities.** Review the TBS Lucid H7 WING first, then the MG-A01 and ASPD-4525 after compatibility checks. No electronics purchase is recorded. A 4S pack, motor, regulator, Pi installation and controller versus pilot cues remain open. FPV equipment is deferred. [Activity 006](activities/2026-12-21-activity-006.md) carries forward the open work from [Activity 005](activities/2026-12-15-activity-005.md).
 
 OpenAI Codex prepared this review from the student logbook, saved worksheet and project planning records. The family handles spending decisions. Christopher validates the assumptions and writes the conclusions.
+
+## December 22, 2026 · Student feedback and application planning
+
+- Christopher reports completing the airspeed lesson. Reuse that evidence, with a link if available. The actual instrument checks stay open.
+- Replace the previous early electronics checkout with one consolidated purchase of the remaining required equipment to minimize fees. Approve only the complete compatible basket with a confirmed cost and workable delivery. Count the reported filament purchase once. [Order workflow](../design/procurement/README.md)
+- Retain the original radio-first sequence. Validate the transmitter, receiver, manual takeover and failsafe on the ground. The pilot flies and recovers the aircraft while sensors log before assisted flight experiments. No automatic recovery behaviour has been verified.
+- Integrate [Ingenious+](ingenious-plus.md) into this and upcoming sessions. Keep original work, drafts and supporting details private. Check eligibility and the scope of earlier AI assistance with the organizer. This is a plan, not a submission record.
+
+Prepared with OpenAI Codex from the family’s update. These decisions do not establish an order, test or award.
