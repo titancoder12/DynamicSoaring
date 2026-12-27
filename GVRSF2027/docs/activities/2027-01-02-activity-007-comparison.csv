@@ -1,0 +1,5 @@
+study_id,case_id,date,design_revision,evidence_type,question,prediction,decision_rule,changed_input,value,unit,fixed_inputs,source_or_settings,output_metric,result,result_unit,uncertainty_or_limit,affected_part_ids,decision,next_check,evidence_file
+EXP-004,reference,,,,,,,,,,,,,,,,,,,
+EXP-004,alternative,,,,,,,,,,,,,,,,,,,
+EXP-005,reference,,,,,,,,,,,,,,,,,,,
+EXP-005,alternative,,,,,,,,,,,,,,,,,,,

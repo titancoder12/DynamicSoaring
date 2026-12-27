@@ -47,3 +47,13 @@ OpenAI Codex prepared this review from the student logbook, saved worksheet and 
 - Integrate [Ingenious+](ingenious-plus.md) into this and upcoming sessions. Keep original work, drafts and supporting details private. Check eligibility and the scope of earlier AI assistance with the organizer. This is a plan, not a submission record.
 
 Prepared with OpenAI Codex from the family’s update. These decisions do not establish an order, test or award.
+
+## December 26, 2026 · Experiments before purchasing
+
+- **Evidence.** E-014 (Dec 22) started a control-sizing calculation. Retain the completed airspeed theory. No subsequent work, finished design study, new purchase, hardware log or flight is assumed.
+- **Decision rule.** For every proposed change, identify the affected part, the result that would change it and the evidence needed. Do the smallest comparison that can answer the question before committing money. Fit, structural dimensions, hinge loading, power, mass, balance, connectors and stock can all change an order. If uncertain, hold that choice and the entire batch. Recheck dependent parts after changes.
+- **[006 revision 3](activities/2026-12-21-activity-006.md).** Use the wing screen, taper and section fit checks, ailerons, mass/CG, V-tail, servo and linkage sizing, matched propulsion, pack and power checks in [purchase order](../design/procurement/README.md). Verify RC and delivery in parallel. Replace the Dec 27 checkout target with a conditional Dec 30 family review. This leaves nine calendar days to Jan 8. Check loans now.
+- **[007](activities/2027-01-02-activity-007.md).** Jan 2–3 starts with any unresolved hold. Check CAD installation and document one useful comparison. Optional sweeps, optimization and automation yield to parts, measurements and real flight. EXP-003 through EXP-008 are study labels from the proposal, separate from activity IDs and any archived simulation runs. A design screen supports a choice. It does not demonstrate energy savings.
+- **Future activities.** Put urgency, affected milestone and a same-day recovery action in both the guide and printable PDF. Carry critical items forward until evidence clears them. Preserve manual RC first, then usable sensor data, verified override and only then assisted trials. Keep the real aircraft and judging package due March 31.
+
+Project planning assisted by OpenAI Codex. Christopher chooses, justifies and records his design and results.
