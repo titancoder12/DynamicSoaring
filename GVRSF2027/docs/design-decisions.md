@@ -56,4 +56,10 @@ Prepared with OpenAI Codex from the family’s update. These decisions do not es
 - **[007](activities/2027-01-02-activity-007.md).** Jan 2–3 starts with any unresolved hold. Check CAD installation and document one useful comparison. Optional sweeps, optimization and automation yield to parts, measurements and real flight. EXP-003 through EXP-008 are study labels from the proposal, separate from activity IDs and any archived simulation runs. A design screen supports a choice. It does not demonstrate energy savings.
 - **Future activities.** Put urgency, affected milestone and a same-day recovery action in both the guide and printable PDF. Carry critical items forward until evidence clears them. Preserve manual RC first, then usable sensor data, verified override and only then assisted trials. Keep the real aircraft and judging package due March 31.
 
+## December 27, 2026 · Measuring a fair energy comparison
+
+- Keep [006 R3](activities/2026-12-21-activity-006.md) and [007](activities/2027-01-02-activity-007.md). The last page of each expands an existing task. Keep the Dec 30 family decision conditional. The 300 mm aileron and estimated local clearance remain provisional, with no change to the aircraft or purchase authorization.
+- Prepare a diagram of all battery inputs, a synchronized channel list, a worked example and an uncertainty check. Record actual elapsed time and distance along the path separately from positive forward displacement. Each attempt keeps its flight ID. The [roadmap](march-2027-plan.md#checks-to-finish-before-the-first-comparison) defines the handoffs and scoring controls.
+- Preserve pilot-controlled flights before assistance. A lower battery score does not by itself identify wind shear as the cause. Try the uniform-wind comparison offline only if the existing model supports it. The [literature review](2026-12-27-flight-energy-review.md) gives the rationale. Additional optimization, a second aircraft and long-range route planning stay outside the March deliverables.
+
 Project planning assisted by OpenAI Codex. Christopher chooses, justifies and records his design and results.
