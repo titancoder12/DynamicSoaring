@@ -39,6 +39,7 @@ The [aircraft design and test plan](aircraft-design-and-test-plan.md) explains w
 
 | Resource | Use it for |
 | --- | --- |
+| [Flight energy review, Dec 27](2026-12-27-flight-energy-review.md) | Wind-aware routing, powered dynamic soaring, prior work and a fair comparison of energy per forward kilometre. |
 | [AI-powered adaptive dynamic soaring dossier](../../docs/projects/ai-powered-adaptive-dynamic-soaring/README.md) | Detailed physics, aircraft/control architecture, comparative experiments, roadmap, and annotated papers for the combined concept. |
 | [Standalone FSL plan: model-guided wing design](https://docs.google.com/document/d/1LFuOe8CJivYmTWZOr8HUuY-tF338UO4iVYqqSEPBuMM/edit) | The proposed reduced soaring model, predicted spar redesign, and independent structural tests. |
 | [Standalone FSL plan: wing mass and bending response](https://docs.google.com/document/d/1dZmtxMwA-xtempr4vKt8oG2OuoJ9H_wThzoe6ApOfPU/edit) | The earlier, narrower fixed-geometry spar comparison. |
