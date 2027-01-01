@@ -1,37 +1,37 @@
 # Aircraft components and ordering schedule
 
-**Dec 26, 2026 · Activity 006 revision 3.** One order for all remaining required purchases. This supersedes the staggered checkout plan. Start with [Activity 006](../../docs/activities/2026-12-21-activity-006.md), the [workbook](../../docs/activities/2026-12-21-activity-006.pdf) and [printable parts checklist](../../docs/activities/Activity-006-parts-checklist.pdf). The family controls spending. No electronics checkout is recorded here.
+**Jan 1, 2027 · [006 recovery insert](../../docs/activities/2027-01-02-activity-006-recovery.md).** One order for all remaining required purchases. This supersedes the staggered checkout plan. Start with [Activity 006](../../docs/activities/2026-12-21-activity-006.md), the [workbook](../../docs/activities/2026-12-21-activity-006.pdf) and [printable parts checklist](../../docs/activities/Activity-006-parts-checklist.pdf). The family controls spending. No electronics checkout is recorded here.
 
 ## One batch, one decision
 
 1. In the private Parts List, use **006 Order**. Keep the original **parts** tab for supplier and model references. Review the complete [25-row register](parts.csv). The sheet calls PACK and HARNESS BTRY and CONNECT on its original tab. COMPUTE breaks out the ASSIST hardware. FPV stays optional and excluded. Use extra lines for unlisted items.
 2. Start with FC, TX, RX and LOG. Confirm the pilot's transmitter, matched receiver, power and February availability. Check GNSS and AIR wiring separately. The completed lesson does not verify the actual kit. Verify radio control, loss-of-signal behaviour and manual recovery before flight. Establish conventional pilot-controlled flight and usable logs before assisted trials.
 3. Check the Dec 19 PLA Aero order separately. Do not count existing orders twice. Check actual stock, loan dates, bench equipment and any absent leads or tools. Leave required unconfirmed items in Review. Use the six design decisions below for components that depend on each other.
-4. Compare complete baskets for the same models and quantities. Confirm each required item, full-cart delivery date, any battery restrictions, backorders and number of shipments. In CAD, sum quantity × unit quote and add shipping, fees and tax once. Deduct confirmed discounts. Record charges in B4:E4, remaining budget in G4 and one seller in K4. Use 0 for confirmed zero. Never assume grant money will pay for it.
+4. Start with one complete basket. Check a fallback only if cost, compatibility or delivery is at risk. Confirm each required item, full-cart delivery date, any battery restrictions, backorders and number of shipments. In CAD, sum quantity × unit quote and add shipping, fees and tax once. Deduct confirmed discounts. Record charges in B4:E4, remaining budget in G4 and one seller in K4. Use 0 for confirmed zero. Never assume grant money will pay for it.
 5. **Hold the entire checkout** while a required item is missing, incompatible, over budget or late. Check a loan, pickup or compatible alternative. A partial price and a second seller are not approval to split the purchase. If consolidation is impossible, document the conflict for the family. The family reviews the final cart and places one order when ready. Record each actual purchase, arrival and receipt separately from the planning dates. Keep personal details private.
 
-The register preserves original decision and reservation targets as history. Use review_by for follow-up and batch_target for the conditional Dec 30 planning date. Record the actual order_date only after confirmation. The existing SHELL date covers the previously ordered filament only. The checklist is a planning copy. Keep private amounts, supplier confirmations and evidence in the working sheet.
+The register preserves original decision and reservation targets as history. Use review_by for follow-up and batch_target for the conditional Jan 5 planning date. Record the actual order_date only after confirmation. The existing SHELL date covers the previously ordered filament only. The checklist is a planning copy. Keep private amounts, supplier confirmations and evidence in the working sheet.
 
 [Wing port map](https://ardupilot.org/plane/docs/common-tbs-lucid-h7-wing.html) · [Matek contents](https://www.mateksys.com/?portfolio=aspd-4525) · [Board manual](https://www.team-blacksheep.com/media/files/tbs-lucid-manual.pdf) · [Balance calculator](../../docs/activities/2026-12-21-activity-006-balance.html)
 
 ## Which experiments must come first?
 
-**Start Dec 27.** Resolve a purchase-changing question before checkout, regardless of study number. Limit EXP-004 and EXP-005 initially to fit, loading and performance sensitivity. Record the basis for no change, or run a targeted comparison now. Leave only independent optimization for 007. A late change reopens affected geometry, mass, control, propulsion, wiring, delivery and budget checks. These EXP labels are proposed studies.
+**Jan 2–5.** Reconcile paper work and use one credible combination first. Save the source, low and high estimate, limit and action if the prediction fails. Accept a preliminary choice only if supported throughout the range with adequate margin. Test the smallest remaining decision-changing uncertainty. Keep an unknown required load, compatibility question or delivery date on HOLD. Reopen affected choices after any change. Record a justified skip for optional studies in 15.
 
 | Build checks ID | Due | Question | Parts and evidence |
 | --- | --- | --- | --- |
-| 01 | Dec 27 | EXP-003 • Wing | SPAR, SHELL, COUPON. Compare AR 7.5 / 8.5 / 9.5 at 1.50 m. Justify loading, design speeds and build limits. |
-| 02 | Dec 27 | EXP-004 • Taper | SPAR, SERVO, LINK. Check local chord, bay depth and hinge clearance. Document no impact or run the relevant cases now. |
-| 03 | Dec 27 | EXP-005 • Airfoil | SPAR, SERVO, MOTOR. Check section depth and drag at relevant scale. Resolve any effect on fit, loads or power before buying. |
-| 04 | Dec 27 | EXP-006 • Ailerons | SERVO, LINK. Compare 225 / 300 / 375 mm per side. Record hinge line, chord, travel, roll response and load basis. |
-| 05 | Dec 28 | Mass and CG | PACK, MOUNT, ASSIST, COMPUTE. Include structure, all equipment, two feasible pack positions and Pi in/out. Update after swaps. |
-| 06 | Dec 28 | EXP-007 • V-tail | SHELL, LINK, SERVO. Record moment arm, projected areas and pitch/yaw check across CG cases, including mixed travel. |
-| 07 | Dec 28 | EXP-008 • Servos | SERVO, LINK, HARNESS. Use 04–06. Support hinge moments, arm ratios, travel, speed, margin at actual voltage and simultaneous current. |
-| 08 | Dec 29 | Motor + prop | MOTOR, PROP, MOUNT. Match measured data to KV, prop and voltage. Check clearance, power and performance in each phase. |
-| 09 | Dec 29 | Energy + balance | PACK, CHARGE. Verify supported 3S/4S pairing, usable Wh, reserve, current, size and charger. Repeat 05–08 as needed. |
-| 10 | Dec 29 | Power + logging | ESC, BUCK, HARNESS, PWRLOG, BENCH. Check ratings, servo rail and optional Pi supply. Account for every battery branch once. |
-| 11 | Dec 30 | Manual RC + sensors | FC, TX, RX, LOG, GNSS, AIR, ASSIST. Start Dec 27. Confirm pilot, radio pair, cables, ports, override plan, loans and dates. |
-| 12 | Dec 30 | One complete cart | ALL incl. OWN, WIND, FIELD and extras. Check quantities, exclusions, loans, fees, budget, next delivery dates and one seller. Recheck changed inputs. |
+| 01 | Jan 2 | EXP-003 • Wing | SPAR, SHELL, COUPON. Reuse AR 7.5 / 8.5 / 9.5 at 1.50 m. Justify loading, design speeds and build limits. |
+| 02 | Jan 2 | EXP-004 • Taper | SPAR, SERVO, LINK. Check local chord, bay depth and hinge clearance. Document no impact or run the relevant cases now. |
+| 03 | Jan 2 | EXP-005 • Airfoil | SPAR, SERVO, MOTOR. Check section depth and drag at relevant scale. Resolve any effect on fit, loads or power before buying. |
+| 04 | Jan 2 | EXP-006 • Ailerons | SERVO, LINK. Reuse 225 / 300 / 375 mm per side. Record hinge line, chord, travel, roll response and load basis. |
+| 05 | Jan 2 | Mass and CG | PACK, MOUNT, ASSIST, COMPUTE. Include structure, all equipment, two feasible pack positions and Pi in/out. Update after swaps. |
+| 06 | Jan 2 | EXP-007 • V-tail | SHELL, LINK, SERVO. Record moment arm, projected areas and pitch/yaw check across CG cases, including mixed travel. |
+| 07 | Jan 3 | EXP-008 • Servos | SERVO, LINK, HARNESS. Use 04–06. Support hinge moments, arm ratios, travel, speed, margin at actual voltage and simultaneous current. |
+| 08 | Jan 3 | Motor + prop | MOTOR, PROP, MOUNT. Match measured data to KV, prop and voltage. Check clearance, power and performance in each phase. |
+| 09 | Jan 3 | Energy + balance | PACK, CHARGE. Verify supported 3S/4S pairing, usable Wh, reserve, current, size and charger. Repeat 05–08 as needed. |
+| 10 | Jan 4 | Power + logging | ESC, BUCK, HARNESS, PWRLOG, BENCH. Check ratings, servo rail and optional Pi supply. Account for every battery branch once. |
+| 11 | Jan 4 | Manual RC + sensors | FC, TX, RX, LOG, GNSS, AIR, ASSIST. Start Jan 2. Confirm pilot, radio pair, cables, ports, override plan, loans and dates. |
+| 12 | Jan 4 | One complete cart | ALL incl. OWN, WIND, FIELD and extras. Check quantities, exclusions, loans, fees, budget, next delivery dates and one seller. Recheck changed inputs. |
 
 Enter revision, dated result and evidence in F and tick E for verified rows. Put unresolved owner and date in G. The private sheet checks completion of 01–12 before 006 Order J4 can display Review cart. Rows 13 onward track the decision and later work. A formula checks presence of evidence only. The family verifies content, inventory, optional exclusions and the full quote. Keep one basket on HOLD if anything required is unverified.
 
@@ -41,12 +41,12 @@ Use the following order for design-dependent items. Research stock, prices, lead
 
 | Step and target | Decision and supporting evidence | Rows to update |
 | --- | --- | --- |
-| 1 · Dec 27–28 | **Geometry and performance.** Compare wing areas and aspect ratios. Record span, planform, airfoil data at the intended scale, tail geometry, moving-surface dimensions and travel. Justify cruise airspeed and maximum design test speed in m/s. Show structural load assumptions, mounting space and pusher clearance. Carry missing inputs into the review. | SHELL, SPAR, MOUNT |
-| 2 · Dec 28 | **Mass and balance.** Allocate grams for structure, avionics, research payload, propulsion including pack, linkage, wiring and fasteners. Compare the sum with 1,600 g. Mark estimates and measurements, include optional computing as a separate case, and compare two battery positions. If heavy or out of balance, revise layout or equipment and repeat Step 1. | [Mass and balance](../weight-and-balance/README.md), ASSIST, PACK |
-| 3 · Dec 28 | **Servos.** Plan for two ailerons and two V-tail surfaces using one servo per surface, subject to the actual design. Estimate hinge moments for the chosen deflections at maximum design speed using supported aerodynamic data. Convert through the actual linkage geometry to servo torque. Check travel, speed, voltage, simultaneous current and fit. Use roughly twice the estimated required torque as Christopher’s preliminary screening target. Verify performance under load with the actual linkage and supply. | SERVO, LINK |
-| 4 · Dec 29 | **Motor and propeller together.** Estimate power required for cruise, climb and powered soaring using the projected weight, speed and drag. Compare matched motor, propeller and pack-voltage test records. Note measured thrust, electrical input, rpm, airflow, current, clearance and efficiency at comparable operating points. Static thrust alone cannot predict cruise efficiency. | MOTOR, PROP |
-| 5 · Dec 29 | **Battery.** Compare 3S and 4S with the exact motor KV and propeller supported by the test data. Estimate usable watt-hours from phase power × time in hours, including avionics, then allow a documented reserve. Match usable energy, current limits, mass, CG and charger. Repeat Steps 4 and 2 when the pack changes. | PACK, CHARGE, MOTOR, PROP |
-| 6 · Dec 29 | **ESC, regulators, wiring and measurement.** Check the electronic speed controller against pack voltage and measured current demand, including peak duration and thermal limits. Budget simultaneous servo loads, identify the servo supply, and document connector and wiring ratings. If the Pi flies, plan a dedicated regulated 5 V supply and verify voltage under realistic peripheral and servo loads. Draw every battery branch and mark the voltage/current measurement points. | ESC, HARNESS, BUCK, ASSIST, PWRLOG |
+| 1 · Jan 2 | **Geometry and performance.** Use the saved comparison of wing areas and aspect ratios. Record span, planform, airfoil data at the intended scale, tail geometry, moving-surface dimensions and travel. Justify cruise airspeed and maximum design test speed in m/s. Show structural load assumptions, mounting space and pusher clearance. Carry missing inputs into the review. | SHELL, SPAR, MOUNT |
+| 2 · Jan 2 | **Mass and balance.** Allocate grams for structure, avionics, research payload, propulsion including pack, linkage, wiring and fasteners. Compare the sum with 1,600 g. Mark estimates and measurements, include optional computing as a separate case, and compare two battery positions. If heavy or out of balance, revise layout or equipment and repeat Step 1. | [Mass and balance](../weight-and-balance/README.md), ASSIST, PACK |
+| 3 · Jan 3 | **Servos.** Plan for two ailerons and two V-tail surfaces using one servo per surface, subject to the actual design. Estimate hinge moments for the chosen deflections at maximum design speed using supported aerodynamic data. Convert through the actual linkage geometry to servo torque. Check travel, speed, voltage, simultaneous current and fit. Use roughly twice the estimated required torque as Christopher’s preliminary screening target. Verify performance under load with the actual linkage and supply. | SERVO, LINK |
+| 4 · Jan 3 | **Motor and propeller together.** Estimate power required for cruise, climb and powered soaring using the projected weight, speed and drag. Compare matched motor, propeller and pack-voltage test records. Note measured thrust, electrical input, rpm, airflow, current, clearance and efficiency at comparable operating points. Static thrust alone cannot predict cruise efficiency. | MOTOR, PROP |
+| 5 · Jan 3 | **Battery.** Use a supported combination of voltage, motor KV and propeller. Record why another pack voltage was excluded or compare both if needed. Estimate usable watt-hours from phase power × time in hours, including avionics, then allow a documented reserve. Match usable energy, current limits, mass, CG and charger. Repeat Steps 4 and 2 when the pack changes. | PACK, CHARGE, MOTOR, PROP |
+| 6 · Jan 4 | **ESC, regulators, wiring and measurement.** Check the electronic speed controller against pack voltage and measured current demand, including peak duration and thermal limits. Budget simultaneous servo loads, identify the servo supply, and document connector and wiring ratings. If the Pi flies, plan a dedicated regulated 5 V supply and verify voltage under realistic peripheral and servo loads. Draw every battery branch and mark the voltage/current measurement points. | ESC, HARNESS, BUCK, ASSIST, PWRLOG |
 
 ### What to bring to the single purchase review
 
@@ -60,13 +60,13 @@ Use the following order for design-dependent items. Research stock, prices, lead
 | Window | Action and evidence |
 | --- | --- |
 | Dec 11–21 history | Early electronics targets passed. The logbook reports a PLA Aero purchase. Other dates were plans. |
-| Dec 27–29 | Resolve 01–10 in sequence. Check pilot loans, seller contents, fees, stock and shipping from day one. |
-| Dec 30 target | Resolve 11–12. Review one entire basket with family. Only nine calendar days remain to Jan 8. Record the decision in 13. |
-| Dec 31 / Jan 2–3 | Follow unresolved requirements first. Use [007](../../docs/activities/2027-01-02-activity-007.md) for fit and any independent comparisons. |
-| Jan 4 | Confirm actual dispatch and loan dates or identify the single biggest blocker if still on hold. |
+| Dec 27–Jan 1 review | Dec 30 passed without recorded confirmation. Reconcile paper records first. |
+| Jan 2–4 | 01–06 on Jan 2, 07–09 on Jan 3, 10–12 on Jan 4. Start stock, fees, delivery, pilot and loan checks Jan 2 in parallel. |
+| Jan 5 | 13. Check H2 and J4. Family confirms one complete order or records the blocker, owner and next date. No automatic purchase. |
+| Jan 6–8 | Confirm dispatch or loans first (17). Use the [shortened 007 schedule](../../docs/march-2027-plan.md#weekly-deliveries) for fit, panel, scoring replay and the actual disarmed log. Escalate late hardware that day. |
 | Jan 8 / 15 / 22 | Jan 8 for first controller log and coupon. Jan 15 for fabrication, sensor calibration and electrical measurements. Jan 22 for assembly, balance and synchronized logging. Preserve Jan 29 ground checks and Feb 5–7 and Feb 12–14 flight windows. |
 
-December 30 to January 15 allows 16 calendar days. Treat shipping times as unknown until a supplier confirms arrival. The CSV dates are project targets in Vancouver time. Record actual commitments, vendor estimates and receipt dates in their separate columns.
+January 5 leaves three calendar days to Jan 8 and ten to Jan 15. Treat shipping times as unknown until a supplier confirms arrival. The CSV dates are project targets in Vancouver time. Record actual commitments, vendor estimates and receipt dates in their separate columns.
 
 ## Working costs
 

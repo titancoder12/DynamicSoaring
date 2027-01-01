@@ -63,3 +63,14 @@ Prepared with OpenAI Codex from the family’s update. These decisions do not es
 - Preserve pilot-controlled flights before assistance. A lower battery score does not by itself identify wind shear as the cause. Try the uniform-wind comparison offline only if the existing model supports it. The [literature review](2026-12-27-flight-energy-review.md) gives the rationale. Additional optimization, a second aircraft and long-range route planning stay outside the March deliverables.
 
 Project planning assisted by OpenAI Codex. Christopher chooses, justifies and records his design and results.
+
+## January 1, 2027 · Recover the build schedule
+
+The [January supplement](activities/2027-01-02-activity-006-recovery.md) replaces the dates and time budgets in the two printed guides for Jan 2–10. Preserve work already done. Target one family decision Jan 5 and check dispatch or loans Jan 6. Jan 8 is at risk. If hardware is late, record an owner and actual retest date. Practice data cannot close a physical check.
+
+- **Use the simplest evidence that answers the decision.** Record the estimate, source, plausible low and high values, limit and recheck trigger. Accept a preliminary choice if it stays within limits with margin across that range. If the result changes the choice or has no support, test that one uncertainty now. If blocked for 15 minutes, assign the next check and work independently elsewhere.
+- **Example.** An earlier calculation gave 1.30 mm at maximum section thickness. The minimum over the servo footprint remains unknown. Check that section with the spar, skins, tabs and wires before deciding fit. Reopen fit and mass if the purchased dimensions differ.
+- **Cut from the required plan.** Repeat wing sweeps, extra V-tail layouts, broad motor comparisons, decorative CAD, a second write-up of existing work and application video production. Restore a comparison only if evidence shows it changes a decision. Future activities use one dated evidence record and short lessons attached to real work.
+- **Keep mandatory checks.** Supported load and electrical limits, the one-order rule, calibration, structural and CG evidence, pilot review, manual recovery and pilot-controlled flight before assistance. Keep comparable field trials, explicit uncertainty and the March 31 judging package.
+
+Planning assistance by OpenAI Codex. No design selection, purchase, test or entry is certified by this schedule change.

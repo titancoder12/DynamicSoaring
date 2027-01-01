@@ -2,7 +2,11 @@
 
 Start a new session from the latest dated entry in [tracker #1](https://github.com/titancoder12/DynamicSoaring/issues/1). It identifies the open activity and where Christopher stopped. The [decision log](../design-decisions.md) records the choices that apply across sessions. The [March 31 roadmap](../march-2027-plan.md) sets their order.
 
-## Current commitments through December 27
+## Start here on January 2, 2027
+
+**[Activity 006 recovery insert](2027-01-02-activity-006-recovery.md) · [Print three pages](2027-01-02-activity-006-recovery.pdf).** Keep the printed guides. This replaces their dates and workload through Jan 10. Use the full 006 and 007 descriptions only where the insert points to them.
+
+## Current commitments through January 1
 
 Carry one [Ingenious+ checkpoint](../ingenious-plus.md) into each session until receipt and both releases are verified. Begin with the earliest unfinished action and the actual portal deadline. Leave drafts private. Skip the completed airspeed lesson. Retain sensor calibration and the pilot-controlled test before assisted flight. Until the [single purchase](../../design/procurement/README.md) is confirmed, carry forward each blocker and the next check for the whole cart. Never turn a parts review into a separate checkout.
 
@@ -12,9 +16,9 @@ Carry one [Ingenious+ checkpoint](../ingenious-plus.md) into each session until 
 
 | When | Start here | Save before moving on |
 | --- | --- | --- |
-| Dec 28–30 | [006 p. 11](2026-12-21-activity-006.md#dec-28-30--what-still-blocks-the-order) first. Preserve the Dec 26–27 calculations. Resume the first open check. | Fit and hinge-load evidence or a documented hold, each battery branch counted once, source for current range and resolution, one family decision. |
-| Jan 2–8 | [007 p. 6](2027-01-02-activity-007.md#jan-3--would-a-longer-path-fool-my-score) within the p. 5 handoff. Order holds still come first. | One channel list with timing, units and gaps, a worked example and the disarmed log when available. |
-| Jan 9–17 | Compare time and energy in [the route study](../2026-12-27-flight-energy-review.md#what-was-validated) for 20 min. Use 30 min of figure preparation for the course and meter diagram. | A one-page comparison, labelled example or bench plot, one limitation and a 60-second explanation. |
+| Jan 2–5 | 006 insert pp. 1–3. Resume the first unsupported purchase check. | 01–06 by Jan 2, 07–09 by Jan 3, 10–12 by Jan 4. Record family decision 13 on Jan 5 or a hold with next date. |
+| Jan 6–8 | 007 in three 90-minute blocks. Check delivery (17) before fit (14). | One CAD view and a justified skip or targeted check (15), panel and scoring replay (16), supervised disarmed log (18) or retest date. |
+| Jan 9–17 | Written application Jan 9–10. Build and calibrate first. Reuse the course sketch and replay for the first figure. | Source, units, one limitation and a brief explanation. Extra reading and video are optional. |
 | Jan 18–29 | Verify the figure against real calibration and synchronized replay. Ask what a slower straight flight would tell you. | Reproducible Wh and distance check, measurement uncertainty, measured mass and balance, ground readiness and pilot takeover evidence. |
 | Feb–Mar | Follow the [flight and scoring plan](../march-2027-plan.md#checks-to-finish-before-the-first-comparison). | Pilot flight first, scoring rules frozen Feb 19, paired trials and exclusions grouped by flight, board text and offline backup Mar 19, proof Mar 26, final package Mar 31. |
 
@@ -44,4 +48,5 @@ Before posting, open the editable Markdown and printable PDF. Check that both in
 | [004](2026-12-12-activity-004.md) | What can I choose before I order? Includes the open Activity 003 evidence on page 1. | [PDF and worksheet](2026-12-12-activity-004.pdf) |
 | [005](2026-12-15-activity-005.md) | Which parts can I order this week? Use the open items from 004 and the [offline balance worksheet](2026-12-15-activity-005-balance.html). | [PDF and decision sheet](2026-12-15-activity-005.pdf) |
 | [006](2026-12-21-activity-006.md) | What must we know before buying? Revision 3 with Dec 27 update on p. 11, Dec 27–30 with [parts checklist](Activity-006-parts-checklist.pdf) and [Ingenious+](../ingenious-plus.md). [Updated CG calculator](2026-12-21-activity-006-balance.html) | [Fillable PDF](2026-12-21-activity-006.pdf) |
-| [007](2027-01-02-activity-007.md) | Will the chosen parts fit? Jan 2–3. Resolve any hold, check CAD and prepare a controller log and practise scoring on p. 6. [Comparison CSV](2027-01-02-activity-007-comparison.csv) | [Fillable PDF](2027-01-02-activity-007.pdf) |
+| [006 supplement](2027-01-02-activity-006-recovery.md) | **Use Jan 2–10.** One order decision and shortened 007. | [PDF](2027-01-02-activity-006-recovery.pdf) |
+| [007](2027-01-02-activity-007.md) | Will the chosen parts fit? Use pp. 2, 5–6 on Jan 6–8. Skip optional sweeps. [Comparison CSV](2027-01-02-activity-007-comparison.csv) | [Fillable PDF](2027-01-02-activity-007.pdf) |
