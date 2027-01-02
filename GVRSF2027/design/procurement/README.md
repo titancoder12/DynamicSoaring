@@ -63,7 +63,7 @@ Use the following order for design-dependent items. Research stock, prices, lead
 | Dec 27–Jan 1 review | Dec 30 passed without recorded confirmation. Reconcile paper records first. |
 | Jan 2–4 | 01–06 on Jan 2, 07–09 on Jan 3, 10–12 on Jan 4. Start stock, fees, delivery, pilot and loan checks Jan 2 in parallel. |
 | Jan 5 | 13. Check H2 and J4. Family confirms one complete order or records the blocker, owner and next date. No automatic purchase. |
-| Jan 6–8 | Confirm dispatch or loans first (17). Use the [shortened 007 schedule](../../docs/march-2027-plan.md#weekly-deliveries) for fit, panel, scoring replay and the actual disarmed log. Escalate late hardware that day. |
+| Jan 6–8 | Confirm dispatch or loans first (17). Allow 50 min daily for fit, panel, logging and the real disarmed controller test. Use the [007 simulation sheet](../../docs/activities/2027-01-06-activity-007-simulation.md) for S1–S3 in the same sessions. Simulation adds no order condition and cannot close a hardware check. Escalate late hardware that day. |
 | Jan 8 / 15 / 22 | Jan 8 for first controller log and coupon. Jan 15 for fabrication, sensor calibration and electrical measurements. Jan 22 for assembly, balance and synchronized logging. Preserve Jan 29 ground checks and Feb 5–7 and Feb 12–14 flight windows. |
 
 January 5 leaves three calendar days to Jan 8 and ten to Jan 15. Treat shipping times as unknown until a supplier confirms arrival. The CSV dates are project targets in Vancouver time. Record actual commitments, vendor estimates and receipt dates in their separate columns.

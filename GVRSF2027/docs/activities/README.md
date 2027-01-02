@@ -4,7 +4,7 @@ Start a new session from the latest dated entry in [tracker #1](https://github.c
 
 ## Start here on January 2, 2027
 
-**[Activity 006 recovery insert](2027-01-02-activity-006-recovery.md) · [Print three pages](2027-01-02-activity-006-recovery.pdf).** Keep the printed guides. This replaces their dates and workload through Jan 10. Use the full 006 and 007 descriptions only where the insert points to them.
+**[Activity 006 recovery insert](2027-01-02-activity-006-recovery.md) · [Print four pages](2027-01-02-activity-006-recovery.pdf).** Keep the printed guides. This replaces their dates and workload through Jan 10. Use the full 006 and 007 descriptions only where the insert points to them. If you have the three-page version, replace only p. 3 with pp. 3–4. Page 4 is the 007 simulation sheet below. Do it once.
 
 ## Current commitments through January 1
 
@@ -17,12 +17,14 @@ Carry one [Ingenious+ checkpoint](../ingenious-plus.md) into each session until 
 | When | Start here | Save before moving on |
 | --- | --- | --- |
 | Jan 2–5 | 006 insert pp. 1–3. Resume the first unsupported purchase check. | 01–06 by Jan 2, 07–09 by Jan 3, 10–12 by Jan 4. Record family decision 13 on Jan 5 or a hold with next date. |
-| Jan 6–8 | 007 in three 90-minute blocks. Check delivery (17) before fit (14). | One CAD view and a justified skip or targeted check (15), panel and scoring replay (16), supervised disarmed log (18) or retest date. |
-| Jan 9–17 | Written application Jan 9–10. Build and calibrate first. Reuse the course sketch and replay for the first figure. | Source, units, one limitation and a brief explanation. Extra reading and video are optional. |
-| Jan 18–29 | Verify the figure against real calibration and synchronized replay. Ask what a slower straight flight would tell you. | Reproducible Wh and distance check, measurement uncertainty, measured mass and balance, ground readiness and pilot takeover evidence. |
-| Feb–Mar | Follow the [flight and scoring plan](../march-2027-plan.md#checks-to-finish-before-the-first-comparison). | Pilot flight first, scoring rules frozen Feb 19, paired trials and exclusions grouped by flight, board text and offline backup Mar 19, proof Mar 26, final package Mar 31. |
+| Jan 6–8 | [007 supplement](2027-01-06-activity-007-simulation.md) · [PDF](2027-01-06-activity-007-simulation.pdf). Three 90-minute sessions. Check dispatch (17), fit and justified skip (14–15), panel and log channels (16), actual controller (18). | Simulation S1–S3 inside the sessions. 40 min reference run, 40 min aircraft inputs and score, 30 min model gaps. Keep 18 open until measured. |
+| Jan 9–10 | Written entry and family review, 2–3 h total. | Receipt and releases privately. |
+| Jan 11–17 | [008](2027-01-11-activity-008.md) · [PDF](2027-01-11-activity-008.pdf). Build and calibrate (19). Estimate cruise (S4). | One labelled figure, range or limitation and uncertainty. Check receipt and signatures. |
+| Jan 18–31 | 008 p. 2. Assemble and verify logs (20), pilot ground checks (21). | S5 powered A vs fixed B by Jan 24, S6 energy-managed C by Jan 31 if supported. One optional offline RL trial inside existing time. |
+| Feb 1–28 | [Flight and scoring plan](../march-2027-plan.md#checks-to-finish-before-the-first-comparison). Start with the pilot (22). | S7 compare forecast and log. S8 freeze Feb 19. S9 test unseen winds. Keep flight results separate (23). |
+| Mar 1–31 | Matched trials Mar 5–7, reserve Mar 12–14. | S10 compare model and field evidence by Mar 19. Proof Mar 26, final judging package Mar 31 (24). |
 
-Use the scheduled calibration and simulation blocks. Defer optional comparisons when a build, safety or logging task is open. A target date alone never marks a task complete.
+From Jan 11 use the [weekly split](../march-2027-plan.md#simulation-alongside-the-build). Protect two hours in five for simulation and analysis. Make both budgets explicit in each activity. Cite the next Simulation ID and the matching Build check, record actual time and preserve required evidence. Keep the real flight windows. Move any displaced block to a named date. Drop extra optimization first.
 
 ## Preparing the next activity
 
@@ -48,5 +50,7 @@ Before posting, open the editable Markdown and printable PDF. Check that both in
 | [004](2026-12-12-activity-004.md) | What can I choose before I order? Includes the open Activity 003 evidence on page 1. | [PDF and worksheet](2026-12-12-activity-004.pdf) |
 | [005](2026-12-15-activity-005.md) | Which parts can I order this week? Use the open items from 004 and the [offline balance worksheet](2026-12-15-activity-005-balance.html). | [PDF and decision sheet](2026-12-15-activity-005.pdf) |
 | [006](2026-12-21-activity-006.md) | What must we know before buying? Revision 3 with Dec 27 update on p. 11, Dec 27–30 with [parts checklist](Activity-006-parts-checklist.pdf) and [Ingenious+](../ingenious-plus.md). [Updated CG calculator](2026-12-21-activity-006-balance.html) | [Fillable PDF](2026-12-21-activity-006.pdf) |
-| [006 supplement](2027-01-02-activity-006-recovery.md) | **Use Jan 2–10.** One order decision and shortened 007. | [PDF](2027-01-02-activity-006-recovery.pdf) |
+| [006 supplement](2027-01-02-activity-006-recovery.md) | **Use Jan 2–10.** One order decision and 007 with simulation on p. 4. | [PDF](2027-01-02-activity-006-recovery.pdf) |
 | [007](2027-01-02-activity-007.md) | Will the chosen parts fit? Use pp. 2, 5–6 on Jan 6–8. Skip optional sweeps. [Comparison CSV](2027-01-02-activity-007-comparison.csv) | [Fillable PDF](2027-01-02-activity-007.pdf) |
+| [007 supplement](2027-01-06-activity-007-simulation.md) | **Jan 6–8.** Reproduce JSBSim and start the UAV inputs. Same task as insert p. 4. | [PDF](2027-01-06-activity-007-simulation.pdf) |
+| [008](2027-01-11-activity-008.md) | **Jan 11–31.** Estimate powered cruise and check A/B/C alongside the build. | [PDF](2027-01-11-activity-008.pdf) |

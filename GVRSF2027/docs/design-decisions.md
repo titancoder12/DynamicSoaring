@@ -74,3 +74,11 @@ The [January supplement](activities/2027-01-02-activity-006-recovery.md) replace
 - **Keep mandatory checks.** Supported load and electrical limits, the one-order rule, calibration, structural and CG evidence, pilot review, manual recovery and pilot-controlled flight before assistance. Keep comparable field trials, explicit uncertainty and the March 31 judging package.
 
 Planning assistance by OpenAI Codex. No design selection, purchase, test or entry is certified by this schedule change.
+
+## January 1, 2027 · Restore simulation alongside the aircraft
+
+The first recovery insert left no named sessions for model work. This correction supersedes its Jan 6–8 allocation. Keep the Jan 2–5 order review and the existing printed workbooks. Use [006 pp. 3–4](activities/2027-01-02-activity-006-recovery.pdf), then [008](activities/2027-01-11-activity-008.md). Protect 110 minutes within Jan 6–8 and approximately 40% of normal engineering time thereafter. The [schedule](march-2027-plan.md#simulation-alongside-the-build) names the checks, evidence and fallbacks through Mar 31.
+
+The [saved SGS cases](../experiments/EXP-001-sanity-checks/outputs/2026-11-21_150822/summary.md) test energy accounting. Christopher needs a separate powered model and independent flight measurements to support a battery claim. Compare cruise, fixed pattern and bounded energy management in that order. Keep any RL trial optional, offline and separately labelled. Freeze before using held-out cases. Pilot control, recovery, bench evidence and physical flight requirements stand. No simulation outcome, model readiness or completion is being recorded here.
+
+Planning assistance by OpenAI Codex. Christopher owns model inputs, decisions, evidence and conclusions.
